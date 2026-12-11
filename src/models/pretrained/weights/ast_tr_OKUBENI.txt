@@ -1,0 +1,22 @@
+INCE AYARLI TURKCE AST MODELI  (Kisi 4 -> Kisi 5)
+==================================================
+
+TEST basarisi: %96.9   (en iyi dogrulama: %98.9)
+7 sinif: yukari, asagi, sag, sol, dur, _bilinmeyen_, _sessizlik_
+
+ICERIK:
+  ast_tr/           -> modelin kendisi (bu klasorun adini DEGISTIRME)
+  ast_tr_model.py   -> ortak predict() arayuzu
+
+KURULUM (bir kere):
+  pip install torch transformers numpy
+
+KULLANIM:
+  from ast_tr_model import ASTTurkishModel
+  model = ASTTurkishModel("ast_tr")
+  tahmin, guven = model.predict(ses)   # ses = 16000 ornekli 1 sn, np.float32
+  # ornek cikti: ("yukari", 0.97)
+
+NOT:
+  - ast_tr/ klasoru ile ast_tr_model.py ayni dizinde dursun.
+  - Mac'te calisiyorsan device="mps", GPU'lu Windows'ta device="cuda" verebilirsin.

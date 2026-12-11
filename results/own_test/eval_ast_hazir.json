@@ -1,0 +1,143 @@
+{
+  "name": "AST (hazır)",
+  "n_samples": 110,
+  "accuracy": 0.0,
+  "macro_f1": 0.0,
+  "params": 85395491,
+  "latency_ms_mean": 36.24966317094566,
+  "latency_ms_median": 35.17256199847907,
+  "latency_ms_p95": 42.02820595091907,
+  "accuracy_per_source": {
+    "own_recordings": 0.0
+  },
+  "labels": [
+    "yukari",
+    "asagi",
+    "sag",
+    "sol",
+    "dur",
+    "_bilinmeyen_",
+    "_sessizlik_"
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      18,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      3,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+    ]
+  ],
+  "report": {
+    "yukari": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20.0
+    },
+    "asagi": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20.0
+    },
+    "sag": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20.0
+    },
+    "sol": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20.0
+    },
+    "dur": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20.0
+    },
+    "_sessizlik_": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 10.0
+    },
+    "micro avg": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 110.0
+    },
+    "macro avg": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 110.0
+    },
+    "weighted avg": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 110.0
+    }
+  }
+}

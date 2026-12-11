@@ -1,0 +1,10 @@
+# audio and large data stay out of git (shared via Drive)
+data/processed/
+data/raw_recordings/
+*.zip
+results/clips/
+__pycache__/
+.pytest_cache/
+
+# ~340 MB, too big for GitHub: share via Drive (Person 4)
+src/models/pretrained/weights/ast_tr/model.safetensors

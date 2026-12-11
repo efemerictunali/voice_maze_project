@@ -1,0 +1,123 @@
+{
+  "name": "CNN (İngilizce → Türkçe)",
+  "n_samples": 444,
+  "accuracy": 0.9797297297297297,
+  "macro_f1": 0.9365947025600726,
+  "params": 241511,
+  "latency_ms_mean": 1.2592242937980782,
+  "latency_ms_median": 1.2036035041091964,
+  "latency_ms_p95": 1.7033098047249946,
+  "accuracy_per_source": {
+    "msc_15lang_tr": 0.9713114754098361,
+    "mswc_tr": 0.99
+  },
+  "labels": [
+    "yukari",
+    "asagi",
+    "sag",
+    "sol",
+    "dur",
+    "_bilinmeyen_"
+  ],
+  "confusion_matrix": [
+    [
+      76,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      41,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      94,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      22,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      198
+    ]
+  ],
+  "report": {
+    "yukari": {
+      "precision": 0.987012987012987,
+      "recall": 0.9743589743589743,
+      "f1-score": 0.9806451612903225,
+      "support": 78.0
+    },
+    "asagi": {
+      "precision": 0.9534883720930233,
+      "recall": 0.9761904761904762,
+      "f1-score": 0.9647058823529412,
+      "support": 42.0
+    },
+    "sag": {
+      "precision": 0.9791666666666666,
+      "recall": 0.9791666666666666,
+      "f1-score": 0.9791666666666666,
+      "support": 96.0
+    },
+    "sol": {
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7272727272727273,
+      "support": 6.0
+    },
+    "dur": {
+      "precision": 0.9565217391304348,
+      "recall": 1.0,
+      "f1-score": 0.9777777777777777,
+      "support": 22.0
+    },
+    "_bilinmeyen_": {
+      "precision": 0.99,
+      "recall": 0.99,
+      "f1-score": 0.99,
+      "support": 200.0
+    },
+    "accuracy": 0.9797297297297297,
+    "macro avg": {
+      "precision": 0.9443649608171852,
+      "recall": 0.9310637973137973,
+      "f1-score": 0.9365947025600726,
+      "support": 444.0
+    },
+    "weighted avg": {
+      "precision": 0.9794527091797063,
+      "recall": 0.9797297297297297,
+      "f1-score": 0.9794655790860725,
+      "support": 444.0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+path,label,speaker_id,source,split
+data/processed/own_recordings/kisi_07/asagi_1.wav,asagi,kisi_07,own_whatsapp,train
+data/processed/own_recordings/kisi_07/sol_1.wav,sol,kisi_07,own_whatsapp,train
+data/processed/own_recordings/kisi_08/sol_1.wav,sol,kisi_08,own_whatsapp,train
+data/processed/own_recordings/kisi_08/asagi_1.wav,asagi,kisi_08,own_whatsapp,train
+data/processed/own_recordings/kisi_09/asagi_1.wav,asagi,kisi_09,own_whatsapp,train
+data/processed/own_recordings/kisi_09/sol_1.wav,sol,kisi_09,own_whatsapp,train
+data/processed/own_recordings/kisi_10/asagi_1.wav,asagi,kisi_10,own_whatsapp,train
+data/processed/own_recordings/kisi_10/sol_1.wav,sol,kisi_10,own_whatsapp,train
+data/processed/own_recordings/kisi_11/sol_1.wav,sol,kisi_11,own_whatsapp,train
+data/processed/own_recordings/kisi_11/asagi_1.wav,asagi,kisi_11,own_whatsapp,train

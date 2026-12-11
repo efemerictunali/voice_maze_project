@@ -1,0 +1,143 @@
+{
+  "name": "CNN (sadece Türkçe)",
+  "n_samples": 110,
+  "accuracy": 0.8363636363636363,
+  "macro_f1": 0.8347265124758732,
+  "params": 241511,
+  "latency_ms_mean": 1.233329179707322,
+  "latency_ms_median": 1.2456670083338395,
+  "latency_ms_p95": 1.4313687483081594,
+  "accuracy_per_source": {
+    "own_recordings": 0.8363636363636363
+  },
+  "labels": [
+    "yukari",
+    "asagi",
+    "sag",
+    "sol",
+    "dur",
+    "_bilinmeyen_",
+    "_sessizlik_"
+  ],
+  "confusion_matrix": [
+    [
+      19,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      15,
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      12,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      19,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      7
+    ]
+  ],
+  "report": {
+    "yukari": {
+      "precision": 0.8636363636363636,
+      "recall": 0.95,
+      "f1-score": 0.9047619047619048,
+      "support": 20.0
+    },
+    "asagi": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 20.0
+    },
+    "sag": {
+      "precision": 0.9230769230769231,
+      "recall": 0.6,
+      "f1-score": 0.7272727272727273,
+      "support": 20.0
+    },
+    "sol": {
+      "precision": 0.7307692307692307,
+      "recall": 0.95,
+      "f1-score": 0.8260869565217391,
+      "support": 20.0
+    },
+    "dur": {
+      "precision": 0.7692307692307693,
+      "recall": 1.0,
+      "f1-score": 0.8695652173913043,
+      "support": 20.0
+    },
+    "_sessizlik_": {
+      "precision": 1.0,
+      "recall": 0.7,
+      "f1-score": 0.8235294117647058,
+      "support": 10.0
+    },
+    "micro avg": {
+      "precision": 0.8440366972477065,
+      "recall": 0.8363636363636363,
+      "f1-score": 0.8401826484018264,
+      "support": 110.0
+    },
+    "macro avg": {
+      "precision": 0.8811188811188811,
+      "recall": 0.8250000000000001,
+      "f1-score": 0.8347265124758732,
+      "support": 110.0
+    },
+    "weighted avg": {
+      "precision": 0.870311506675143,
+      "recall": 0.8363636363636363,
+      "f1-score": 0.8357444307223428,
+      "support": 110.0
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": "AST (Türkçe ince ayar)",
+  "n_samples": 110,
+  "accuracy": 0.9,
+  "macro_f1": 0.9066017979061457,
+  "params": 85373959,
+  "latency_ms_mean": 37.00603559105234,
+  "latency_ms_median": 36.427646002266556,
+  "latency_ms_p95": 40.87020449806005,
+  "accuracy_per_source": {
+    "own_recordings": 0.9
+  },
+  "labels": [
+    "yukari",
+    "asagi",
+    "sag",
+    "sol",
+    "dur",
+    "_sessizlik_"
+  ],
+  "confusion_matrix": [
+    [
+      20,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      13,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      17,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      19,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "report": {
+    "yukari": {
+      "precision": 0.7692307692307693,
+      "recall": 1.0,
+      "f1-score": 0.8695652173913043,
+      "support": 20.0
+    },
+    "asagi": {
+      "precision": 1.0,
+      "recall": 0.65,
+      "f1-score": 0.7878787878787878,
+      "support": 20.0
+    },
+    "sag": {
+      "precision": 1.0,
+      "recall": 0.85,
+      "f1-score": 0.918918918918919,
+      "support": 20.0
+    },
+    "sol": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 20.0
+    },
+    "dur": {
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1-score": 0.9743589743589743,
+      "support": 20.0
+    },
+    "_sessizlik_": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 0.9,
+    "macro avg": {
+      "precision": 0.9282051282051281,
+      "recall": 0.9083333333333333,
+      "f1-score": 0.9066017979061457,
+      "support": 110.0
+    },
+    "weighted avg": {
+      "precision": 0.9216783216783216,
+      "recall": 0.9,
+      "f1-score": 0.8981110522612499,
+      "support": 110.0
+    }
+  }
+}

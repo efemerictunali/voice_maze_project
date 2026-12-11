@@ -1,0 +1,13 @@
+pygame>=2.5
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+soundfile
+sounddevice
+pytest
+torch
+transformers
+librosa
+torchaudio
