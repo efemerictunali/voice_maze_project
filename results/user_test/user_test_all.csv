@@ -1,0 +1,9 @@
+timestamp,player,mode,difficulty,size,seed,time_sec,steps,optimal_steps,wall_hits,commands,order
+2026-12-12T16:30:15,dogukan,klavye,Orta,8x8,7,8.76,26,26,0,26,ilk
+2026-12-12T16:44:53,dogukan,ses,Orta,8x8,7,30.08,26,26,0,17,ikinci
+2026-12-12T00:12:48,eda,klavye,Orta,8x8,7,16.42,28,26,3,31,ilk
+2026-12-12T00:16:05,eda,ses,Orta,8x8,7,168.0,78,26,5,49,ikinci
+2026-12-12T16:59:17,kadir,ses,Orta,8x8,7,28.3,26,26,0,17,ilk
+2026-12-12T17:00:05,kadir,ses,Orta,8x8,963302,40.17,40,40,1,24,seed7_disi
+2026-12-12T00:27:11,simal,ses,Orta,8x8,7,36.55,26,26,0,17,ilk
+2026-12-12T00:30:00,simal,klavye,Orta,8x8,7,12.94,26,26,1,27,ikinci
